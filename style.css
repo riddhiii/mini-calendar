@@ -1,0 +1,57 @@
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  background-color: rgb(205, 238, 238);
+}
+.calendar-container {
+  text-align: center;
+  background-color: thistle;
+  width: 300px;
+  border-radius: 25px;
+  box-shadow: 10px 10px 20px rgba(205, 3, 236, 0.168);
+  overflow: hidden;
+}
+.month-name {
+  margin: 0;
+  background-color: rgba(154, 109, 154, 0.682);
+  padding: 10px;
+  font-size: 50px;
+  font-weight: bold;
+}
+.day-name {
+  margin: 1px;
+
+  padding: 10px;
+  font-size: 20px;
+}
+.day-number {
+  margin: 1px;
+
+  padding: 10px;
+  font-size: 50px;
+}
+.year {
+  margin: 20;
+  font-weight: 500;
+  padding: 10px;
+  font-size: 20px;
+}
+#icon-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1; /* stays in background */
+  overflow: hidden;
+}
+
+.icon {
+  position: absolute;
+  font-size: 20px;
+  opacity: 0.3;
+}
